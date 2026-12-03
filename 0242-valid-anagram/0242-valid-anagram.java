@@ -1,7 +1,5 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        s=s.replaceAll("\\s","").toLowerCase();
-        t=t.replaceAll("\\s","").toLowerCase();
         // if lengths don't match
         if (s.length() != t.length()){
             return false;
