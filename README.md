@@ -22,6 +22,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0412-fizz-buzz) |
 ## Simulation
@@ -32,4 +33,8 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0242-valid-anagram) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
