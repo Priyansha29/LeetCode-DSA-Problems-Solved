@@ -27,6 +27,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0125-valid-palindrome) |
@@ -39,6 +40,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0242-valid-anagram) |
 ## Two Pointers
@@ -86,4 +88,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0509-fibonacci-number) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
