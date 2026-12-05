@@ -22,6 +22,7 @@
 | [0007-reverse-integer](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## String
 |  |
@@ -73,4 +74,16 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0933-number-of-recent-calls) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Priyansha29/LeetCode-DSA-Problems-Solved/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
